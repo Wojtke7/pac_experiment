@@ -22,8 +22,8 @@ export function Summary({
     <main className="mx-auto max-w-md space-y-6 px-4 py-10">
       <div className="rounded-2xl bg-white p-6 text-center shadow-lg">
         <p className="text-3xl">✓</p>
-        <h1 className="mt-2 text-xl font-bold text-slate-900">Konto Lingvo utworzone</h1>
-        <p className="mt-1 text-sm text-slate-600">Twój okres próbny Premium właśnie się zaczął.</p>
+        <h1 className="mt-2 text-xl font-bold text-slate-900">Wszystko gotowe</h1>
+        <p className="mt-1 text-sm text-slate-600">Możesz zacząć pierwszą lekcję w Lingvo.</p>
       </div>
 
       <section className="rounded-2xl border border-slate-300 bg-white p-6">

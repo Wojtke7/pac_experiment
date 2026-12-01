@@ -1,6 +1,7 @@
 import type { FormEvent } from 'react'
 
-// Krok 1: dane konta. Identyczny we wszystkich wariantach.
+// Krok 1: założenie konta. Identyczny we wszystkich wariantach; konto powstaje niezależnie
+// od późniejszej decyzji o wiadomościach marketingowych.
 export function AccountStep({ onNext }: { onNext: () => void }) {
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault()
@@ -51,7 +52,7 @@ export function AccountStep({ onNext }: { onNext: () => void }) {
         type="submit"
         className="w-full rounded-lg bg-indigo-600 px-4 py-2.5 font-semibold text-white hover:bg-indigo-500"
       >
-        Dalej
+        Załóż konto
       </button>
       <p className="text-center text-xs text-slate-400">
         To prototyp do badania. Wpisane dane nie są nigdzie zapisywane.

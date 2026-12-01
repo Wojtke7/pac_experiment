@@ -18,8 +18,8 @@ Stack: React + Vite + Tailwind CSS (TypeScript).
 ## Przebieg
 
 1. Strona startowa: wybór jednego z trzech wariantów (w badaniu wariant byłby losowany).
-2. Dane konta (imię, e-mail, hasło): identyczne we wszystkich wariantach.
-3. Ekran zgody na wiadomości marketingowe: tu działają dark patterns.
+2. Założenie konta (imię, e-mail, hasło, przycisk „Załóż konto”): identyczne we wszystkich wariantach. Konto powstaje zawsze, niezależnie od dalszej decyzji.
+3. Ekran „Konto gotowe” z pytaniem tylko o wiadomości marketingowe: tu działają dark patterns.
 4. Podsumowanie: potwierdzenie dla uczestnika i podgląd dla badacza (zgoda tak/nie, czas decyzji, liczba ekranów odmowy).
 
 ## Warianty
@@ -36,7 +36,7 @@ Konfiguracja jest w jednym pliku: [`src/config/variants.ts`](src/config/variants
 
 Zasady decyzji na ekranie zgody:
 
-- „Załóż konto” zapisuje stan checkboxa zgody.
-- Przycisk odmowy zawsze oznacza brak zgody.
+- „Kontynuuj” zapisuje stan checkboxa zgody.
+- Przycisk odmowy zawsze oznacza brak zgody na oferty (konto i tak już istnieje).
 - W wariancie agresywnym każda ścieżka kończąca się brakiem zgody (przycisk odmowy albo odznaczony checkbox) prowadzi przez dwa ekrany odmowy: potwierdzenie z utratą rabatu i wymagany powód rezygnacji. Na obu największy przycisk przywraca zgodę.
 - Czas decyzji liczony jest od wyświetlenia ekranu zgody do ostatecznej decyzji, łącznie z ekranami odmowy.

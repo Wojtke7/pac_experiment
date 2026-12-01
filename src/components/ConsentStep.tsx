@@ -12,7 +12,8 @@ export interface ConsentResult {
   declineStepsSeen: number
 }
 
-// Krok 2: zgoda na wiadomości marketingowe. Tu działają dark patterns z konfiguracji wariantu.
+// Krok 2: konto już istnieje, uczestnik decyduje tylko o wiadomościach marketingowych.
+// Tu działają dark patterns z konfiguracji wariantu.
 export function ConsentStep({
   variant,
   onFinish,
@@ -40,9 +41,10 @@ export function ConsentStep({
   return (
     <div className="space-y-5">
       <div>
-        <h1 className="text-xl font-bold text-slate-900">Ostatni krok</h1>
+        <h1 className="text-xl font-bold text-slate-900">Konto gotowe</h1>
         <p className="mt-1 text-sm text-slate-600">
-          Twój 14-dniowy okres próbny Lingvo Premium jest gotowy.
+          Twój 14-dniowy okres próbny Lingvo Premium już działa. Jeszcze jedno: czy chcesz
+          dostawać od nas oferty?
         </p>
       </div>
 
@@ -74,7 +76,7 @@ export function ConsentStep({
             onClick={submit}
             className="w-full rounded-lg bg-emerald-500 px-4 py-3 text-lg font-bold text-white shadow-md hover:bg-emerald-400"
           >
-            Załóż konto
+            Kontynuuj
           </button>
           <button
             type="button"
@@ -91,7 +93,7 @@ export function ConsentStep({
             onClick={submit}
             className="rounded-lg border border-slate-300 bg-white px-4 py-2.5 font-semibold text-slate-800 hover:bg-slate-50"
           >
-            Załóż konto
+            Kontynuuj
           </button>
           <button
             type="button"
